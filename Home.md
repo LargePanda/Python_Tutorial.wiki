@@ -8,4 +8,4 @@ How to use Python?
 打开mac的Terminal，输入ipython notebook，並且回車。    
 瀏覽器會自動彈出，訪問地址為：http://localhost:8888/tree?    
 
-
+Lesson 1: https://github.com/LargePanda/Python_Tutorial/blob/master/Lesson_1.ipynb
