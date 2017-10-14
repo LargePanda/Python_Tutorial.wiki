@@ -1,6 +1,8 @@
 Welcome to the Python_Tutorial wiki!
 
-How to install Python    
+How to install Python?    
+点击 https://www.anaconda.com/download/#macos，选择 2.7 version，根据提示完成安装。    
 
 How to use Python?    
-1. Terminal
+打开mac的Terminal，输入ipython notebook，並且回車。    
+
